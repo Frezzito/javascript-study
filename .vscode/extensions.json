@@ -1,0 +1,10 @@
+{
+    // See https://go.microsoft.com/fwlink/?LinkId=827846
+    // for details about VS Code extension recommendations
+    "recommendations": [
+        "esbenp.prettier-vscode",
+        "PKief.material-icon-theme",
+        "rocketseat.theme-omni",
+        "ritwickdey.LiveServer"
+    ]
+}
